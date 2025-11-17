@@ -1,10 +1,10 @@
 # Mattermost Docker config
 
-A docker-compose stack to deploy on a Linux box.
+A Terraform stack to deploy Mattermost in an Openstack Project using K3s, CNPG and some Gateway API Controller.
 
 ## Requirements
 
-See [openstack_setup.md](./openstack_setup.md) for requirements and docs on how to use this config in an Openstack project
+A Terraform Cloud Workspace with env variables `OS_APPLICATION_CREDENTIAL_ID` and `OS_APPLICATION_CREDENTIAL_SECRET` set.
 
 ## Setup
 
